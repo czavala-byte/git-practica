@@ -12,6 +12,5 @@ echo "Modulo de clientes en desarrollo";
 
 echo "<br>";
 
-echo "Modulo de productos agregado desde GitHub";
-
+echo "Modulo de productos y precios";
 ?>
